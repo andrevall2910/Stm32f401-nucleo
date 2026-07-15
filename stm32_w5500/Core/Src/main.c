@@ -21,6 +21,7 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
+#include "wizchip_port.h"
 
 /* USER CODE END Includes */
 
@@ -94,6 +95,9 @@ int main(void)
   MX_SPI2_Init();
   MX_USART1_UART_Init();
   /* USER CODE BEGIN 2 */
+
+  // initialize the w5500 module
+  W5500_Init();
 
   /* USER CODE END 2 */
 
