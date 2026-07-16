@@ -14,7 +14,7 @@
 #include "DHCP/dhcp.h"
 #include "DNS/dns.h"
 
-#define W5500_SPI hspi1
+#define W5500_SPI hspi2 // we use spi 2 in this f401 nucleo exampleß
 #define LOG_UART  huart1
 #define USE_DHCP  0
 
@@ -34,10 +34,13 @@ wiz_NetInfo netInfo = {
 
 /*************************************************   NO Changes After This   ***************************************************************/
 
-#define W5500_CS_LOW()     HAL_GPIO_WritePin(CS_GPIO_Port, CS_Pin, GPIO_PIN_RESET)
-#define W5500_CS_HIGH()    HAL_GPIO_WritePin(CS_GPIO_Port, CS_Pin, GPIO_PIN_SET)
-#define W5500_RST_LOW()    HAL_GPIO_WritePin(RESET_GPIO_Port, RESET_Pin, GPIO_PIN_RESET)
-#define W5500_RST_HIGH()   HAL_GPIO_WritePin(RESET_GPIO_Port, RESET_Pin, GPIO_PIN_SET)
+// gpio write hal sample
+// void HAL_GPIO_WritePin(GPIO_TypeDef* GPIOx, uint16_t GPIO_Pin, GPIO_PinState PinState)
+// gpio port C with pins being CS_Pin and  RST_Pin
+#define W5500_CS_LOW()     HAL_GPIO_WritePin(GPIOC, SPI2_CS_Pin, GPIO_PIN_RESET)
+#define W5500_CS_HIGH()    HAL_GPIO_WritePin(GPIOC, SPI2_CS_Pin, GPIO_PIN_SET)
+#define W5500_RST_LOW()    HAL_GPIO_WritePin(GPIOC, SPI2_RST_Pin, GPIO_PIN_RESET)
+#define W5500_RST_HIGH()   HAL_GPIO_WritePin(GPIOC, SPI2_RST_Pin, GPIO_PIN_SET)
 
 
 extern SPI_HandleTypeDef W5500_SPI;
