@@ -97,7 +97,11 @@ int main(void)
   /* USER CODE BEGIN 2 */
 
   // initialize the w5500 module
-  W5500_Init();
+  // add error handler to init
+  if (W5500_Init() != 0)
+  {
+	  Error_Handler();
+  }
 
   /* USER CODE END 2 */
 

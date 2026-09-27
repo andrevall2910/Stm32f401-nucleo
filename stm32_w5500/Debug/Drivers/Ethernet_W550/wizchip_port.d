@@ -29,7 +29,7 @@ Drivers/Ethernet_W550/wizchip_port.o: \
  ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h \
  ../Drivers/Ethernet_W550/wizchip_conf.h \
  ../Drivers/Ethernet_W550/W5500/w5500.h \
- /Users/andresvalladadres/GIt/Stm32f401-nucleo/stm32_w5500/Drivers/Ethernet_W550/wizchip_conf.h \
+ /home/kalvin/Stm32f401-nucleo/stm32_w5500/Drivers/Ethernet_W550/wizchip_conf.h \
  ../Drivers/Ethernet_W550/socket.h ../Drivers/Ethernet_W550/DHCP/dhcp.h \
  ../Drivers/Ethernet_W550/DNS/dns.h
 ../Core/Inc/main.h:
@@ -62,7 +62,7 @@ Drivers/Ethernet_W550/wizchip_port.o: \
 ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h:
 ../Drivers/Ethernet_W550/wizchip_conf.h:
 ../Drivers/Ethernet_W550/W5500/w5500.h:
-/Users/andresvalladadres/GIt/Stm32f401-nucleo/stm32_w5500/Drivers/Ethernet_W550/wizchip_conf.h:
+/home/kalvin/Stm32f401-nucleo/stm32_w5500/Drivers/Ethernet_W550/wizchip_conf.h:
 ../Drivers/Ethernet_W550/socket.h:
 ../Drivers/Ethernet_W550/DHCP/dhcp.h:
 ../Drivers/Ethernet_W550/DNS/dns.h:

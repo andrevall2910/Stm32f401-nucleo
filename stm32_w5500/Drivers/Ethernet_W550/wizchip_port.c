@@ -16,7 +16,7 @@
 
 #define W5500_SPI hspi2 // we use spi 2 in this f401 nucleo exampleß
 #define LOG_UART  huart1
-#define USE_DHCP  0
+#define USE_DHCP  1
 
 
 wiz_NetInfo netInfo = {

@@ -64,8 +64,8 @@ all: main-build
 main-build: stm32_w5500.elf secondary-outputs
 
 # Tool invocations
-stm32_w5500.elf stm32_w5500.map: $(OBJS) $(USER_OBJS) /Users/andresvalladadres/GIt/Stm32f401-nucleo/stm32_w5500/STM32F401RETX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-gcc -o "stm32_w5500.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"/Users/andresvalladadres/GIt/Stm32f401-nucleo/stm32_w5500/STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="stm32_w5500.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+stm32_w5500.elf stm32_w5500.map: $(OBJS) $(USER_OBJS) /home/kalvin/Stm32f401-nucleo/stm32_w5500/STM32F401RETX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-gcc -o "stm32_w5500.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"/home/kalvin/Stm32f401-nucleo/stm32_w5500/STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="stm32_w5500.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 
