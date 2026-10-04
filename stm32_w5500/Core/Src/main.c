@@ -22,6 +22,7 @@
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 #include "wizchip_port.h"
+#include "tcp_server.h"
 
 /* USER CODE END Includes */
 
@@ -60,6 +61,10 @@ static void MX_USART1_UART_Init(void);
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
+
+void led_Control(int value){
+	HAL_GPIO_WritePin(LD2_GPIO_Port, LD2_Pin, value);
+}
 
 /* USER CODE END 0 */
 
@@ -102,6 +107,8 @@ int main(void)
   {
 	  Error_Handler();
   }
+
+  tcp_server_blocking_loop();
 
   /* USER CODE END 2 */
 
